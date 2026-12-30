@@ -1,6 +1,6 @@
 # Hi, I'm Dominik 👋
 
-I work across **C/C++ & Embedded Systems**, **Android (Kotlin)**, and **PLC / Industrial Robotics**. Below is a curated overview of my repositories grouped by domain.
+I work across **C/C++ & Embedded Systems**, **IoT**, **Android (Kotlin)**, and **PLC / Industrial Robotics**. Below is a curated overview of my repositories grouped by domain.
 
 ## 🔧 C / C++ & Embedded Systems
 | Project | Description | Tech Stack | Link |
@@ -8,6 +8,11 @@ I work across **C/C++ & Embedded Systems**, **Android (Kotlin)**, and **PLC / In
 | **SM-lab-project** | PID temperature control mini project | `C`, `STM32`, `PID` | [Repo](https://github.com/D0minB/SM-lab-project) |
 | **LED-Matrix-Remote-Control** | Remotely controlled LED Matrix via Bluetooth | `C++`, `Arduino`, `Bluetooth` | [Repo](https://github.com/D0minB/LED-Matrix-Remote-Control) |
 | **air_hockey** | Air hockey game (PSiO project) | `C++`, `SFML` | [Repo](https://github.com/D0minB/air_hockey) |
+
+## 🌐 IoT (Mobile App + Robot Simulation)
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **RobotVisualization** | Android app for robot visualization and Bluetooth communication | `Kotlin`, `Android`, `C++`, `MATLAB`, `Bluetooth` | [Repo](https://github.com/D0minB/RobotVisualization) |
 
 ## ⚙️ PLC & Industrial Robotics
 | Project | Description | Tech Stack | Link |
@@ -19,7 +24,6 @@ I work across **C/C++ & Embedded Systems**, **Android (Kotlin)**, and **PLC / In
 ## 📱 Android
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **RobotVisualization** | Android app for robot visualization and Bluetooth communication | `Kotlin`, `Android`, `C++`, `MATLAB`, `Bluetooth` | [Repo](https://github.com/D0minB/RobotVisualization) |
 | **TaskManager** | Task management app with local database storage | `Kotlin`, `Android`, `SQLite` | [Repo](https://github.com/D0minB/TaskManager) |
 | **WeatherApp** | Weather forecast app using HTTP requests and JSON parsing | `Kotlin`, `Android`, `HTTP`, `JSON` | [Repo](https://github.com/D0minB/WeatherApp) |
 | **ToDoList** | Simple To-Do list Android application | `Kotlin`, `Android` | [Repo](https://github.com/D0minB/ToDoList) |
