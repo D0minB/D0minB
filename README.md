@@ -9,6 +9,13 @@ I work across **C/C++ & Embedded Systems**, **Android (Kotlin)**, and **PLC / In
 | **LED-Matrix-Remote-Control** | Remotely controlled LED Matrix via Bluetooth | `C++`, `Arduino`, `Bluetooth` | [Repo](https://github.com/D0minB/LED-Matrix-Remote-Control) |
 | **air_hockey** | Air hockey game (PSiO project) | `C++`, `SFML` | [Repo](https://github.com/D0minB/air_hockey) |
 
+## ⚙️ PLC & Industrial Robotics
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Robot-Comau** | Comau industrial robot control project | `PLC`, `Robotics`, `C` | [Repo](https://github.com/D0minB/Robot-Comau) |
+| **TIA-Portal-learning** | PLC learning projects and exercises in Siemens TIA Portal | `PLC`, `TIA Portal`, `XSLT` | [Repo](https://github.com/D0minB/TIA-Portal-learning) |
+| **Automation-Studio-learning** | PLC learning projects in B&R Automation Studio | `PLC`, `Automation Studio` | [Repo](https://github.com/D0minB/Automation-Studio-learning) |
+
 ## 📱 Android
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
@@ -17,13 +24,6 @@ I work across **C/C++ & Embedded Systems**, **Android (Kotlin)**, and **PLC / In
 | **WeatherApp** | Weather forecast app using HTTP requests and JSON parsing | `Kotlin`, `Android`, `HTTP`, `JSON` | [Repo](https://github.com/D0minB/WeatherApp) |
 | **ToDoList** | Simple To-Do list Android application | `Kotlin`, `Android` | [Repo](https://github.com/D0minB/ToDoList) |
 | **FootballQuiz** | Football quiz mobile application | `Kotlin`, `Android` | [Repo](https://github.com/D0minB/FootballQuiz) |
-
-## ⚙️ PLC & Industrial Robotics
-| Project | Description | Tech Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **Robot-Comau** | Comau industrial robot control project | `PLC`, `Robotics`, `C` | [Repo](https://github.com/D0minB/Robot-Comau) |
-| **TIA-Portal-learning** | PLC learning projects and exercises in Siemens TIA Portal | `PLC`, `TIA Portal`, `XSLT` | [Repo](https://github.com/D0minB/TIA-Portal-learning) |
-| **Automation-Studio-learning** | PLC learning projects in B&R Automation Studio | `PLC`, `Automation Studio` | [Repo](https://github.com/D0minB/Automation-Studio-learning) |
 
 ## 🤖 Other Projects (ROS / Python / AI)
 | Project | Description | Tech Stack | Link |
