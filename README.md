@@ -1,12 +1,33 @@
-<h1 align="center">Hi 👋, I'm Dominik</h1>
-<h3 align="center">Automation Control and Robotics student from Poland</h3>
+# Hi, I'm Dominik 👋
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=dominikbogielczyk&label=Profile%20views&color=0e75b6&style=flat" alt="dominikbogielczyk" /> </p>
+I work across **C/C++ & Embedded Systems**, **Android (Kotlin)**, and **PLC / Industrial Robotics**. Below is a curated overview of my repositories grouped by domain.
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+## 🔧 C / C++ & Embedded Systems
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **SM-lab-project** | PID temperature control mini project | `C`, `STM32`, `PID` | [Repo](https://github.com/D0minB/SM-lab-project) |
+| **LED-Matrix-Remote-Control** | Remotely controlled LED Matrix via Bluetooth | `C++`, `Arduino`, `Bluetooth` | [Repo](https://github.com/D0minB/LED-Matrix-Remote-Control) |
+| **air_hockey** | Air hockey game (PSiO project) | `C++`, `SFML` | [Repo](https://github.com/D0minB/air_hockey) |
 
-<br /> <br />
+## 📱 Android
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **RobotVisualization** | Android app for robot visualization and Bluetooth communication | `Kotlin`, `Android`, `C++`, `MATLAB`, `Bluetooth` | [Repo](https://github.com/D0minB/RobotVisualization) |
+| **TaskManager** | Task management app with local database storage | `Kotlin`, `Android`, `SQLite` | [Repo](https://github.com/D0minB/TaskManager) |
+| **WeatherApp** | Weather forecast app using HTTP requests and JSON parsing | `Kotlin`, `Android`, `HTTP`, `JSON` | [Repo](https://github.com/D0minB/WeatherApp) |
+| **ToDoList** | Simple To-Do list Android application | `Kotlin`, `Android` | [Repo](https://github.com/D0minB/ToDoList) |
+| **FootballQuiz** | Football quiz mobile application | `Kotlin`, `Android` | [Repo](https://github.com/D0minB/FootballQuiz) |
 
-[![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=dominikbogielczyk&theme=dracula&exclude_repo=Robot-Comau,SM-lab-project)](https://github.com/anuraghazra/github-readme-stats)
+## ⚙️ PLC & Industrial Robotics
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Robot-Comau** | Comau industrial robot control project | `PLC`, `Robotics`, `C` | [Repo](https://github.com/D0minB/Robot-Comau) |
+| **TIA-Portal-learning** | PLC learning projects and exercises in Siemens TIA Portal | `PLC`, `TIA Portal`, `XSLT` | [Repo](https://github.com/D0minB/TIA-Portal-learning) |
+| **Automation-Studio-learning** | PLC learning projects in B&R Automation Studio | `PLC`, `Automation Studio` | [Repo](https://github.com/D0minB/Automation-Studio-learning) |
 
+## 🤖 Other Projects (ROS / Python / AI)
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Portable-little-console** | Portable game console project (KN RAI) | `Python`, `Raspberry Pi`, `Pygame` | [Repo](https://github.com/D0minB/Portable-little-console) |
+| **TurtlebotNode** | ROS node for TurtleBot control | `Python`, `ROS` | [Repo](https://github.com/D0minB/TurtlebotNode) |
+| **crosswalk-detection-project** | Crosswalk detection using signal processing and AI | `Python`, `Jupyter Notebook`, `AI` | [Repo](https://github.com/D0minB/crosswalk-detection-project) |
